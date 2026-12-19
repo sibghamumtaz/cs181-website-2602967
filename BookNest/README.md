@@ -25,6 +25,7 @@ BookNest is a responsive book-discovery website. Visitors can learn about the pr
 - Mobile navigation and dark-mode preference stored with `localStorage`.
 - Current year displayed using the Date object.
   Responsive navigation for desktop and mobile screens.
+  Search and category filtering for browsing the book collection.
 
 ## Testing
 - Local testing: VS Code Live Server.
