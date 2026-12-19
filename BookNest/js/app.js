@@ -1,3 +1,4 @@
+// Main JavaScript file for BookNest website
 // Shared navigation, theme, footer year, collection rendering and form validation.
 document.addEventListener('DOMContentLoaded', () => {
   const yearElements = document.querySelectorAll('.current-year');
