@@ -55,3 +55,5 @@ images/mobile-home.png
 
 ## Running locally
 Open the project folder in VS Code and use the Live Server extension to open `index.html`. The collection page uses `fetch()` and should not be opened directly through a `file://` URL.
+## Project Status
+BookNest includes four responsive pages with interactive features and a dynamically loaded book collection.
