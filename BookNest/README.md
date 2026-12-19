@@ -29,7 +29,7 @@ BookNest is a responsive book-discovery website. Visitors can learn about the pr
   Contact form validation with helpful error messages.
   Dark mode with saved user preference using localStorage.
   Four integrated pages: Home, About, Gallery and Contact
-  
+
 ## Testing
 - Local testing: VS Code Live Server.
 - Browsers tested: Microsoft Edge
@@ -51,6 +51,7 @@ images/mobile-home.png
 - Fonts: Google Fonts (DM Sans and Playfair Display).
 - Book titles and authors are used as sample catalogue content.
 - Code structure and implementation were developed with assistance from ChatGPT (OpenAI). Review, test and understand the code before submission.
+  This project was developed as part of the CS-181L Semester assignment.
 
 ## Running locally
 Open the project folder in VS Code and use the Live Server extension to open `index.html`. The collection page uses `fetch()` and should not be opened directly through a `file://` URL.
