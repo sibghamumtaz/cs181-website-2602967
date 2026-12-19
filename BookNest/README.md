@@ -27,7 +27,7 @@ BookNest is a responsive book-discovery website. Visitors can learn about the pr
   Responsive navigation for desktop and mobile screens.
   Search and category filtering for browsing the book collection.
   Contact form validation with helpful error messages.
-
+  Dark mode with saved user preference using localStorage.
 ## Testing
 - Local testing: VS Code Live Server.
 - Browsers tested: Microsoft Edge
