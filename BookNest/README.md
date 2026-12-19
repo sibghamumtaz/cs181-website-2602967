@@ -1,0 +1,50 @@
+# BookNest – Book Discovery Website
+
+## Student details
+- Name: Sibgha Mumtaz
+- Roll number: 2602967
+- Section: A
+
+## Website description
+BookNest is a responsive book-discovery website. Visitors can learn about the project, browse a collection of books, search by title or author, filter by genre, change the colour theme and use a validated contact form.
+
+## Pages
+- `index.html` – Home
+- `about.html` – About BookNest
+- `gallery.html` – Searchable and filterable book collection
+- `contact.html` – Contact form with client-side validation
+
+## Features and course concepts
+- Semantic HTML5 structure, navigation, table, lists, links and labelled form fields.
+- External CSS, CSS variables, selector types, Flexbox, Grid and responsive media queries.
+- JavaScript event listeners, arrow functions, template literals and array `filter()`.
+- JSON book data loaded with `fetch()` and `async/await`.
+- DOM cards created using `createElement()`, `textContent` and `append()`.
+- Search and category filtering without reloading.
+- Mobile navigation and dark-mode preference stored with `localStorage`.
+- Current year displayed using the Date object.
+
+## Testing
+- Local testing: VS Code Live Server.
+- Browsers tested: Microsoft Edge
+- Mobile testing: Testing responsive layout using Microsoft Edge DevTools (Responsive Mode, 360px width).
+- HTML validation: W3C validator result 
+  index.html: No errors, one warning.
+  about.html: No errors or warnings.
+  gallery.html: No errors or warnings.
+  contact.html: No errors or warnings.
+- Browser console:No errors after testing.
+
+## Live website
+[Add your GitHub Pages URL here]
+
+## Screenshots
+images/desktop-home.png
+images/mobile-home.png
+## Credits
+- Fonts: Google Fonts (DM Sans and Playfair Display).
+- Book titles and authors are used as sample catalogue content.
+- Code structure and implementation were developed with assistance from ChatGPT (OpenAI). Review, test and understand the code before submission.
+
+## Running locally
+Open the project folder in VS Code and use the Live Server extension to open `index.html`. The collection page uses `fetch()` and should not be opened directly through a `file://` URL.

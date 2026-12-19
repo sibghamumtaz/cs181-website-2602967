@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "category": "Fiction",
+    "description": "A witty story about first impressions, family and relationships.",
+    "coverColor": "#8b625b"
+  },
+  {
+    "id": 2,
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "category": "Fiction",
+    "description": "A quiet adventure grows into an unforgettable journey.",
+    "coverColor": "#55766b"
+  },
+  {
+    "id": 3,
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "category": "Science",
+    "description": "An accessible introduction to big questions about the universe.",
+    "coverColor": "#435b78"
+  },
+  {
+    "id": 4,
+    "title": "The Gene",
+    "author": "Siddhartha Mukherjee",
+    "category": "Science",
+    "description": "A sweeping account of the history and science of genetics.",
+    "coverColor": "#8b7652"
+  },
+  {
+    "id": 5,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "category": "History",
+    "description": "A broad exploration of human history and the development of societies.",
+    "coverColor": "#876b48"
+  },
+  {
+    "id": 6,
+    "title": "The Silk Roads",
+    "author": "Peter Frankopan",
+    "category": "History",
+    "description": "A history that follows the networks connecting people and places.",
+    "coverColor": "#536d75"
+  },
+  {
+    "id": 7,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "category": "Personal Growth",
+    "description": "Practical ideas for building habits through small, consistent changes.",
+    "coverColor": "#6d7960"
+  },
+  {
+    "id": 8,
+    "title": "Mindset",
+    "author": "Carol S. Dweck",
+    "category": "Personal Growth",
+    "description": "An introduction to how beliefs about learning can shape our approach.",
+    "coverColor": "#9b6a52"
+  }
+]

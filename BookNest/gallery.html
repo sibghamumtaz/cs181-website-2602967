@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the BookNest book collection.">
+  <title>Book Collection | BookNest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="index.html">Book<span>Nest.</span></a><button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html" aria-current="page">Book collection</a><a href="contact.html">Contact</a></div><button class="theme-toggle" type="button" aria-label="Toggle dark mode">◐</button>
+  </nav></header>
+  <main class="container page-main">
+    <section class="page-intro compact"><p class="eyebrow">The reading shelf</p><h1>Find your next <em>favourite.</em></h1><p class="lead">Search by title or author, or choose a genre to narrow your list.</p></section>
+    <section class="collection-tools" aria-label="Book search and filters">
+      <label class="sr-only" for="book-search">Search books by title or author</label><input id="book-search" type="search" placeholder="Search books or authors...">
+      <div class="filter-buttons" role="group" aria-label="Filter by category"><button class="filter-button active" type="button" data-category="All">All books</button><button class="filter-button" type="button" data-category="Fiction">Fiction</button><button class="filter-button" type="button" data-category="Science">Science</button><button class="filter-button" type="button" data-category="History">History</button><button class="filter-button" type="button" data-category="Personal Growth">Personal growth</button></div>
+    </section>
+    <p class="results-line" id="results-count" aria-live="polite">Loading books...</p>
+    <section class="book-grid" id="book-grid" aria-label="Book collection"><p>Loading the collection...</p></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html">Book<span>Nest.</span></a><p>Made for readers and the worlds they find.</p><p>© <span class="current-year"></span> BookNest</p></div></footer>
+</body></html>

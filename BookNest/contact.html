@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact the BookNest team.">
+  <title>Contact | BookNest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="index.html">Book<span>Nest.</span></a><button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Book collection</a><a href="contact.html" aria-current="page">Contact</a></div><button class="theme-toggle" type="button" aria-label="Toggle dark mode">◐</button>
+  </nav></header>
+  <main class="container page-main">
+    <section class="page-intro compact"><p class="eyebrow">Say hello</p><h1>Let's talk <em>books.</em></h1><p class="lead">Have a suggestion or a question? Send a message using the form below.</p></section>
+    <section class="contact-layout section">
+      <div><h2>We'd love to hear from you.</h2><p>Share a book recommendation, suggest a genre or tell us what you would like to see in the collection.</p><div class="contact-detail"><span>✉</span><p><strong>Email</strong><br>hello@booknest.example</p></div><div class="contact-detail"><span>⌂</span><p><strong>Response time</strong><br>Usually within two working days</p></div></div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row"><label for="full-name">Full name</label><input id="full-name" name="fullName" type="text" autocomplete="name" required minlength="2"></div>
+        <div class="form-row"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="form-row"><label for="interest">What are you interested in?</label><select id="interest" name="interest" required><option value="">Choose a topic</option><option>Book recommendation</option><option>Fiction</option><option>Science</option><option>History</option><option>Other</option></select></div>
+        <div class="form-row"><label for="message">Your message</label><textarea id="message" name="message" rows="5" required minlength="10"></textarea></div>
+        <p class="form-message" id="form-message" aria-live="polite"></p>
+        <button class="button" type="submit">Send message</button>
+        <p class="form-hint">Demo form: your message is validated in the browser and is not sent to a server.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html">Book<span>Nest.</span></a><p>Made for readers and the worlds they find.</p><p>© <span class="current-year"></span> BookNest</p></div></footer>
+</body></html>
