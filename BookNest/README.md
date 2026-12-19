@@ -40,7 +40,7 @@ BookNest is a responsive book-discovery website. Visitors can learn about the pr
 - Browser console:No errors after testing.
 
 ## Live website
-[Add your GitHub Pages URL here]
+https://github.com/sibghamumtaz/cs181-website-2602967
 
 ## Screenshots
 images/desktop-home.png
