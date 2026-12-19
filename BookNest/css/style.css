@@ -1,5 +1,6 @@
 /* Main stylesheet for BookNest website*/
 /* Design tokens */
+/* Global design variables for constant styling*/
 :root{--ink:#292D2B;--muted:#6F766F;--paper:#FAF7F0;--surface:#FFFDF8;--soft:#E8DCC8;--accent:#B77B55;--accent-dark:#8e4d36;--line:#e5e1d8;--shadow:0 18px 45px rgba(42,37,31,.09)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
