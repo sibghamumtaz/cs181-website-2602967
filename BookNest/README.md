@@ -6,7 +6,7 @@
 - Section: A
 
 ## Website description
-BookNest is a responsive book-discovery website. Visitors can learn about the project, browse a collection of books, search by title or author, filter by genre, change the colour theme and use a validated contact form.
+BookNest is a responsive book-discovery website. Visitors can learn about the project, browse a collection of books, search by title or author, filter by genre, change the colour theme and use a validated contact form.BookNest is designed to provide a simple, accessible, and user-friendlybrowsing experience for book lovers.
 
 ## Pages
 - `index.html` – Home
