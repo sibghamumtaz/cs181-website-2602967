@@ -19,6 +19,7 @@ BookNest is a responsive book-discovery website. Visitors can learn about the pr
 - External CSS, CSS variables, selector types, Flexbox, Grid and responsive media queries.
 - JavaScript event listeners, arrow functions, template literals and array `filter()`.
 - JSON book data loaded with `fetch()` and `async/await`.
+  Dynamic book collection loaded from a structured JSON data file.
 - DOM cards created using `createElement()`, `textContent` and `append()`.
 - Search and category filtering without reloading.
 - Mobile navigation and dark-mode preference stored with `localStorage`.
